@@ -5,7 +5,7 @@ import './PremiumCarShowcase.css';
 import car1 from '../assets/icon4.jpg';
 import car2 from '../assets/icon5.jpg';
 import car3 from '../assets/icon6.jpg';
-import car4 from '../assets/bmw_vintage.png';
+import car4 from '../assets/icon8.jpg';
 import car5 from '../assets/icon7.jpg';
 
 const cars = [

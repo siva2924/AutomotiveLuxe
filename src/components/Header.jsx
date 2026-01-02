@@ -2,7 +2,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import './Header.css';
-import bmwLogo from '../assets/bmw_logo_new.jpg';
+import bmwLogo from '../assets/logo.jpg';
 
 const Header = () => {
     return (

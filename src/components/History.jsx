@@ -4,7 +4,7 @@ import "./History.css";
 import vintage1 from "../assets/icon1.jpg";
 import vintage2 from "../assets/icon2.jpg";
 import vintage3 from "../assets/icon3.jpg";
-import bmwVintage from "../assets/bmw_vintage.png";
+import bmwVintage from "../assets/icon8.jpg";
 
 const cars = [
   {

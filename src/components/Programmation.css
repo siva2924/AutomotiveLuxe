@@ -1,0 +1,120 @@
+.programmation {
+    padding: 40px 0;
+    background-color: #fff;
+    /* or match body bg */
+    overflow: hidden;
+}
+
+.prog-title {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 24px;
+    margin-left: 20px;
+    text-transform: lowercase;
+    /* match reference 'programmation' */
+}
+
+.prog-scroll-wrapper {
+    overflow-x: auto;
+    /* Enable manual scroll */
+    width: 100%;
+    /* Hide scrollbar for cleaner look */
+    scrollbar-width: none;
+    /* Firefox */
+    -ms-overflow-style: none;
+    /* IE/Edge */
+}
+
+.prog-scroll-wrapper::-webkit-scrollbar {
+    display: none;
+    /* Chrome/Safari */
+}
+
+.prog-scroll-track {
+    display: flex;
+    width: max-content;
+    /* Removed animation for manual control */
+}
+
+.prog-card {
+    width: 320px;
+    height: 400px;
+    /* Tall cards like reference */
+    margin: 0 15px;
+    border: 2px solid #e30613;
+    /* Renault Red border */
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+    background: #000;
+}
+
+.prog-image-wrapper {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.prog-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* optional, matches overall theme */
+}
+
+/* Tag top left */
+.prog-tag {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background-color: #e30613;
+    color: white;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+    text-transform: lowercase;
+}
+
+/* Footer info area - mimicking the red/white date badges in reference */
+.prog-footer {
+    position: absolute;
+    bottom: 20px;
+    left: 15px;
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+    width: 100%;
+}
+
+.prog-date-badge {
+    background: #e30613;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.7rem;
+    font-weight: bold;
+    line-height: 1.1;
+    text-align: center;
+}
+
+.prog-info h3 {
+    color: white;
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
+}
+
+
+
+.prog-scroll-track:hover {
+    animation-play-state: paused;
+}

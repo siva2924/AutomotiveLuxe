@@ -1,0 +1,275 @@
+/* PremiumCarShowcase.css */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap');
+
+.premium-showcase-container {
+    font-family: 'Outfit', sans-serif;
+    background-color: #050505;
+    color: #fff;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+.intro-section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: radial-gradient(circle at center, #1a1a1a 0%, #000000 100%);
+    opacity: 0;
+    animation: fadeIn 2s ease-out forwards;
+}
+
+.intro-title {
+    font-size: 5rem;
+    font-weight: 700;
+    letter-spacing: -2px;
+    background: linear-gradient(to right, #fff, #666);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+    transform: translateY(20px);
+    animation: slideUp 1.5s cubic-bezier(0.19, 1, 0.22, 1) forwards 0.5s;
+    opacity: 0;
+}
+
+.intro-subtitle {
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: #888;
+    opacity: 0;
+    animation: fadeDesc 1.5s ease-out forwards 1s;
+}
+
+.scroll-indicator {
+    position: absolute;
+    bottom: 2rem;
+    opacity: 0;
+    animation: fadeDesc 1.5s ease-out forwards 1.5s;
+}
+
+.scroll-text {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #555;
+    margin-bottom: 0.5rem;
+}
+
+.scroll-line {
+    width: 1px;
+    height: 60px;
+    background: linear-gradient(to bottom, #fff, transparent);
+    margin: 0 auto;
+}
+
+/* Car Sections */
+.car-section {
+    height: 100vh;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5%;
+    perspective: 1000px;
+    /* Enable 3D space */
+}
+
+/* Backgrounds for variety */
+.bg-dark {
+    background-color: #0a0a0a;
+}
+
+.bg-charcoal {
+    background-color: #111;
+}
+
+.bg-midnight {
+    background-color: #05080a;
+}
+
+.section-content {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1400px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Text Styling */
+.car-info {
+    flex: 0 0 35%;
+    opacity: 0;
+    transform: translateX(-50px);
+    transition: all 1s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.car-section.visible .car-info {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.car-brand {
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    color: #b7b7b7;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.car-model {
+    font-size: 4rem;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 1.5rem;
+    display: block;
+    background: linear-gradient(45deg, #ffffff, #999999);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.car-desc {
+    font-size: 1.1rem;
+    color: #777;
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+/* Visual Container */
+.car-visual {
+    flex: 0 0 60%;
+    position: relative;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    /* Initial state for entrance animation */
+    transform: scale(0.8) translateZ(-100px) rotateY(-5deg);
+    transition: opacity 1.2s ease-out, transform 1.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.car-section.visible .car-visual {
+    opacity: 1;
+    transform: scale(1) translateZ(0) rotateY(0);
+}
+
+/* Image styling */
+.car-image {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 20px 40px rgba(0, 0, 0, 0.6));
+    z-index: 2;
+    /* Light reflection effect */
+    -webkit-mask-image: linear-gradient(to right, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 100%);
+    mask-image: linear-gradient(to right, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 1) 100%);
+}
+
+/* Background Accents */
+.visual-bg-glow {
+    position: absolute;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.08) 0%, transparent 70%);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+}
+
+/* Specs Grid */
+.specs-grid {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    display: flex;
+    gap: 3rem;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 1s ease-out 0.3s;
+}
+
+.car-section.visible .specs-grid {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.spec-item {
+    text-align: left;
+}
+
+.spec-value {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    display: block;
+}
+
+.spec-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #555;
+    letter-spacing: 1px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeDesc {
+    to {
+        opacity: 1;
+    }
+}
+
+/* Mobile Adaptations */
+@media (max-width: 900px) {
+    .section-content {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+
+    .car-info {
+        margin-top: 2rem;
+        transform: translateY(30px);
+    }
+
+    .car-visual {
+        height: 40vh;
+        width: 100%;
+        transform: scale(0.9);
+    }
+
+    .car-section.visible .car-info {
+        transform: translateY(0);
+    }
+
+    .specs-grid {
+        position: relative;
+        justify-content: center;
+        margin-top: 2rem;
+        width: 100%;
+    }
+
+    .intro-title {
+        font-size: 3rem;
+    }
+}

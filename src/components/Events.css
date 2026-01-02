@@ -1,0 +1,78 @@
+/* Section */
+.events {
+  padding: 60px 0;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 40px;
+}
+
+/* 🔥 Banner wrapper */
+.event-banner {
+  position: relative;
+  width: 100%;
+  max-width: 800px;
+  /* Reduced width */
+  margin: 0 auto;
+  /* Centered */
+  height: 400px;
+  /* Reduced height */
+  overflow: hidden;
+  cursor: pointer;
+  perspective: 1000px;
+  /* for 3D */
+  border-radius: 16px;
+  /* Optional rounded corners since it is smaller now */
+}
+
+/* Image */
+.event-banner img {
+  width: 100%;
+  height: 400px;
+  /* Matching height */
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+/* 🔥 Title overlay */
+.event-title-overlay {
+  position: absolute;
+  left: 20px;
+  bottom: 20px;
+  color: white;
+  z-index: 2;
+}
+
+.event-title-overlay h3 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* Dark gradient for readability */
+.event-banner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top,
+      rgba(0, 0, 0, 0.6),
+      transparent);
+}
+
+/* ========================= */
+/* 🔥 HOVER EFFECTS */
+/* ========================= */
+
+/* ✅ 2D zoom */
+.event-banner:hover img {
+  transform: scale(1.1);
+}
+
+/* 🔥 OPTIONAL 3D effect (enable if you want) */
+/*
+.event-banner:hover img {
+  transform: rotateY(8deg) scale(1.05);
+}
+*/

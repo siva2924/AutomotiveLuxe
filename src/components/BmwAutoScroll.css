@@ -1,0 +1,66 @@
+.bmw-wrapper {
+  width: 100%;
+  overflow: hidden;
+  background: whitesmoke;
+  padding: 30px 0;
+}
+
+
+.bmw-track {
+  display: flex;
+  width: max-content;
+  margin-bottom: 2rem;
+  /* Spacing between rows */
+}
+
+/* Row 1: Left Scroll */
+.start-left {
+  animation: scrollLeft 25s linear infinite;
+}
+
+/* Row 2: Right Scroll */
+.start-right {
+  animation: scrollRight 25s linear infinite;
+}
+
+.bmw-card {
+  min-width: 280px;
+  height: 180px;
+  margin: 0 16px;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.bmw-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Scroll Left: 0% to -50% (assuming content is doubled) */
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* Scroll Right: -50% to 0% */
+@keyframes scrollRight {
+  0% {
+    transform: translateX(-50%);
+  }
+
+  100% {
+    transform: translateX(0);
+  }
+}
+
+/* Hover pause */
+.bmw-track:hover {
+  animation-play-state: paused;
+}

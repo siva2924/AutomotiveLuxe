@@ -1,0 +1,197 @@
+.visit-section {
+  padding: 60px 0;
+  overflow: hidden;
+}
+
+.visit-banner {
+  position: relative;
+  width: 100%;
+  min-height: 500px;
+  border-radius: 24px;
+  /* Background image set in JSX to fix path resolution */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+/* Dark overlay gradient for text readability on left */
+.visit-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.6) 30%, transparent 100%);
+  border-radius: 24px;
+}
+
+.visit-content {
+  position: relative;
+  z-index: 2;
+  height: 100%;
+}
+
+.visit-title {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
+  text-transform: lowercase;
+  margin-bottom: 20px;
+}
+
+/* PHONE MOCKUP */
+.phone-mockup {
+  width: 280px;
+  height: 550px;
+  background: #000;
+  border-radius: 40px;
+  padding: 12px;
+  /* Bezel */
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+  position: relative;
+  /* Initial state for animation if needed, or constant float */
+  animation: floatPhone 6s ease-in-out infinite;
+  margin-top: -50px;
+  /* Slight overlap top/bottom possibility */
+  margin-bottom: -50px;
+  border: 4px solid #333;
+}
+
+/* Screen */
+.phone-screen {
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  border-radius: 32px;
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Mock App UI */
+.app-header {
+  padding: 40px 20px 20px;
+  text-align: center;
+}
+
+.app-header h3 {
+  font-size: 1.5rem;
+  font-weight: 800;
+  margin: 0;
+  color: #000;
+}
+
+.app-header span {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.app-map-visual {
+  flex: 1;
+  position: relative;
+  background: #fdfdfd;
+}
+
+/* Isometric block mimicking the floor plan */
+.iso-block {
+  width: 180px;
+  height: 250px;
+  background: #eee;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotateX(45deg) rotateZ(-45deg);
+  border-radius: 10px;
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.1);
+  border: 2px solid #ddd;
+}
+
+/* Map Nodes */
+.map-node {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 5;
+}
+
+.map-node .icon {
+  width: 40px;
+  height: 40px;
+  background: rgba(227, 6, 19, 0.1);
+  /* Renault red tint */
+  border: 2px solid #e30613;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.map-node .label {
+  margin-top: 5px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  color: #000;
+  background: rgba(255, 255, 255, 0.8);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Position nodes roughly around the iso-block */
+.node-1 {
+  top: 30%;
+  left: 20%;
+  animation: pulseNode 3s infinite;
+}
+
+.node-2 {
+  top: 40%;
+  right: 20%;
+  animation: pulseNode 3s infinite 1s;
+}
+
+.node-3 {
+  bottom: 30%;
+  left: 40%;
+  animation: pulseNode 3s infinite 2s;
+}
+
+/* ANIMATIONS */
+@keyframes floatPhone {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulseNode {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+@media (max-width: 768px) {
+  .visit-title {
+    font-size: 2rem;
+  }
+
+  .phone-mockup {
+    margin-top: 40px;
+    height: 400px;
+    width: 220px;
+  }
+}

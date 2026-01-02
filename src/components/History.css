@@ -1,0 +1,50 @@
+.cars-scroll-wrapper {
+  overflow: hidden;
+  width: 100%;
+}
+
+.cars-scroll-track {
+  display: flex;
+  width: max-content;
+  animation: scrollLeft 20s linear infinite;
+  will-change: transform;
+}
+
+.car-card {
+  width: 300px;
+  margin: 0 16px;
+  background: #000;
+  border-radius: 16px;
+  overflow: hidden;
+  color: #fff;
+}
+
+/* IMAGE */
+.car-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+/* VIDEO */
+.car-video {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+/* AUTO SCROLL LEFT */
+@keyframes scrollLeft {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* hover pause */
+.cars-scroll-track:hover {
+  animation-play-state: paused;
+}

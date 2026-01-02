@@ -1,0 +1,110 @@
+/* Feature Item Animations - Horizontal Banner */
+
+.detail-container {
+    background: #111;
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    /* Hide scrollbar */
+    padding: 2rem 0;
+}
+
+.banner-track {
+    display: flex;
+    width: max-content;
+    animation: scroll-left 40s linear infinite;
+}
+
+.banner-track:hover {
+    animation-play-state: paused;
+}
+
+.feature-item {
+    position: relative;
+    width: 400px;
+    /* Fixed width for banner cards */
+    height: 60vh;
+    margin: 0 1rem;
+    flex-shrink: 0;
+    overflow: hidden;
+    background: #000;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    will-change: transform;
+}
+
+.feature-item .feature-img-wrap {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.feature-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 1.5s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.feature-item .feature-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    width: auto;
+    padding: 1.5rem;
+
+    /* Premium Glass Effect */
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+
+    text-align: left;
+    transform: translateY(0);
+    opacity: 1;
+    transition: all 0.3s ease;
+}
+
+.feature-item:hover .feature-overlay {
+    background: rgba(0, 0, 0, 0.6);
+    border-color: rgba(255, 255, 255, 0.3);
+    transform: translateY(-5px);
+}
+
+.feature-title {
+    font-size: 1.5rem;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0.5rem;
+}
+
+.feature-desc {
+    color: #aeaeae;
+    font-size: 0.9rem;
+}
+
+.feature-item:hover {
+    box-shadow: 0 0 30px rgba(0, 255, 255, 0.3);
+    /* Tech Cyan Glow */
+    border-color: rgba(0, 255, 255, 0.8);
+}
+
+.feature-item:hover img {
+    transform: scale(1.15);
+    filter: contrast(1.2);
+}
+
+@keyframes scroll-left {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+        /* Move half way (assuming duplicated list) */
+    }
+}

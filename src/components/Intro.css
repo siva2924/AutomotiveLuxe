@@ -1,0 +1,31 @@
+/* Fullscreen overlay styling */
+.intro-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background-color: #000;
+    z-index: 9999;
+    /* Ensure it covers everything */
+    /* Removed flex to prevent transition conflicts */
+    overflow: hidden;
+    /* Prevent video overflow during resize */
+
+    /* Animation properties - Faster 0.8s duration */
+    transition: all 0.8s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
+/* Video styling to cover screen */
+.intro-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.8s ease;
+}
+
+/* Hidden state for fade out */
+.intro-overlay.hidden {
+    opacity: 0;
+    pointer-events: none;
+}

@@ -1,0 +1,166 @@
+/* src/components/Footer.css */
+.site-footer {
+  background: #000000;
+  color: #ffffff;
+  padding: 80px 0 40px;
+  margin-top: 0;
+  font-family: "NouvelR", sans-serif;
+}
+
+/* General Layout */
+.footer-content {
+  padding: 0 4%;
+}
+
+/* Headings */
+.footer-heading {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 1.2rem;
+  text-transform: lowercase;
+}
+
+/* Lists */
+.footer-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-list li {
+  margin-bottom: 0.8rem;
+}
+
+.footer-list a {
+  color: #999999;
+  text-decoration: none;
+  font-size: 0.85rem;
+  text-transform: lowercase;
+  transition: color 0.3s ease;
+}
+
+.footer-list a:hover {
+  color: #ffffff;
+}
+
+/* Newsletter Section */
+.newsletter-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  text-transform: lowercase;
+}
+
+.newsletter-text {
+  font-size: 1rem;
+  color: #666;
+  margin-bottom: 1rem;
+  max-width: 400px;
+}
+
+.btn-newsletter {
+  background: linear-gradient(90deg, #a020f0, #ff00ff);
+  /* Approx purple/pink gradient */
+  border: none;
+  color: white;
+  padding: 10px 24px;
+  border-radius: 4px;
+  /* Slightly rounded or 30px for pill */
+  font-weight: 600;
+  text-transform: lowercase;
+  font-style: italic;
+  transition: opacity 0.3s;
+}
+
+.btn-newsletter:hover {
+  opacity: 0.9;
+  color: white;
+}
+
+/* Social Icons */
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icon {
+  width: 36px;
+  height: 36px;
+  background: #333;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+
+.social-icon:hover {
+  background: #555;
+  color: white;
+}
+
+/* Legal Text Block */
+.legal-text-section {
+  border-top: 1px solid #222;
+}
+
+.legal-note {
+  font-size: 0.75rem;
+  color: #666;
+}
+
+.legal-block p {
+  margin-bottom: 0.5rem;
+  font-size: 0.7rem;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  border-top: none;
+  /* Removed as we have the legal section border */
+}
+
+.footer-address {
+  font-size: 0.8rem;
+  color: #999;
+}
+
+.footer-copyright {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+.footer-bottom-links a {
+  color: #999;
+  font-size: 0.75rem;
+  text-decoration: none;
+  text-transform: lowercase;
+}
+
+.footer-bottom-links a:hover {
+  color: white;
+}
+
+.footer-lang-selector .btn-outline-light {
+  border-color: #333;
+  color: #999;
+  font-size: 0.8rem;
+}
+
+.footer-lang-selector .btn-outline-light:hover {
+  background: #222;
+  color: white;
+  border-color: #555;
+}
+
+@media (max-width: 991px) {
+  .newsletter-section {
+    margin-top: 2rem;
+    padding-left: 0 !important;
+  }
+}

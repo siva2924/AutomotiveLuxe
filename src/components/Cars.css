@@ -1,0 +1,72 @@
+/* src/components/Cars.css */
+.cars {
+  padding: 60px 0;
+  background-color: #f8f9fa;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+/* Horizontal scroll container */
+.cars-scroll {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+}
+
+/* Hide scrollbar (optional) */
+.cars-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+/* Car card */
+.car-card {
+  min-width: 250px;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  text-align: center;
+  flex-shrink: 0;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  cursor: pointer;
+  perspective: 1000px; /* for 3D hover */
+}
+
+/* Image */
+.car-card img.car-img {
+  width: 300%;
+  height: 40vh;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Name */
+.car-name {
+  margin: 10px 0 5px 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Link */
+.car-link {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #007bff;
+  text-decoration: none;
+}
+
+/* Hover effect 2D/3D */
+.car-card:hover {
+  transform: scale(1.05) rotateY(5deg);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.car-card:hover img.car-img {
+  transform: scale(1.1);
+}
